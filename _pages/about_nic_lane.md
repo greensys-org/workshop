@@ -1,3 +1,0 @@
-<p class="talk-title-line"><strong>Talk Title:</strong> Monitoring GPUs in Cloud Platforms: Challenges and Opportunities for Orchestration <a href="{{ '/speakers/pierre-jacquet/' | relative_url }}" target="_blank" rel="noopener">[Details]</a></p>
-
-**Bio:** Dr. Pierre Jacquet is a postdoctoral researcher at Universite du Quebec (ETS Montreal, Canada) and research scientist at OVHcloud, a hyperscale cloud provider. He holds a Ph.D. in Computer Science from the University of Lille, France. His research focuses on large-scale datacenter environments in applied contexts, spanning the full lifecycle of cloud instances from design and orchestration to monitoring. A particular emphasis of his work is reducing the environmental impact of cloud infrastructures.
