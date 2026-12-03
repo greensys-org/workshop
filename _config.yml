@@ -3,13 +3,13 @@
 # -----------------------------------------------------------------------------
 
 title: >
-  GreenSys: 2nd International Workshop on Systems and Methods for Sustainable Large-Scale AI
-first_name: GreenSys 2026 # the website first name
+  GreenSys: 3rd International Workshop on Systems and Methods for Sustainable Large-Scale AI
+first_name: GreenSys 2027 # the website first name
 middle_name:
 last_name:
 email: greensysorg@gmail.com
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Website for the 2nd International Workshop on Systems and Methods for Sustainable Large-Scale AI (GreenSys'26) co-located with EuroSys 2026.
+  Website for the 3rd International Workshop on Systems and Methods for Sustainable Large-Scale AI (GreenSys'27) co-located with EuroSys 2027.
 footer_text: >
 keywords: eurosys, greensys, workshop # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
@@ -398,6 +398,7 @@ imagemagick:
   input_directories:
     - assets/img/ # current site assets
     - 2025/assets/img/ # keep archive assets working while they live under /2025
+    - 2026/assets/img/ # keep archive assets working while they live under /2026
   input_formats:
     - ".jpg"
     - ".jpeg"

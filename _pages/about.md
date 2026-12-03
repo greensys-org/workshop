@@ -6,14 +6,14 @@ nav_order: 1
 social: true
 carousels:
   - images:
-      - image: /assets/img/edinburgh-castle.jpg
-        attribution: Kim Traynor, CC BY-SA 3.0 <https://creativecommons.org/licenses/by-sa/3.0>, via Wikimedia Commons
-      - image: /assets/img/arthurs-seat.jpg
-        attribution: Tilmandralle, Public Domain
-      - image: /assets/img/holyrood-palace.jpg
-        attribution: Saffron Blaze, CC BY-SA 3.0 <https://creativecommons.org/licenses/by-sa/3.0>, via Wikimedia Commons
-      - image: /assets/img/calton-hill.jpg
-        attribution: Saffron Blaze, CC BY-SA 3.0 <https://creativecommons.org/licenses/by-sa/3.0>, via Wikimedia Commons
+      - image: /assets/img/rabat-hassan-tower.jpg
+        attribution: UmaimaJM, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0>, via Wikimedia Commons
+      - image: /assets/img/rabat-kasbah-udayas.jpg
+        attribution: P. Hughes, CC BY 4.0 <https://creativecommons.org/licenses/by/4.0>, via Wikimedia Commons
+      - image: /assets/img/rabat-mausoleum.jpg
+        attribution: IssamBarhoumi, CC BY-SA 4.0 <https://creativecommons.org/licenses/by-sa/4.0>, via Wikimedia Commons
+      - image: /assets/img/rabat-bou-regreg.jpg
+        attribution: Captain Raju, CC0, via Wikimedia Commons
 ---
 
 {% include carousel.html height="50" unit="%" duration="7" number="1" %}
@@ -35,16 +35,16 @@ carousels:
     </div>
     <div class="row align-items-center">
         <div class="col-12 col-md-3">
-            <strong>Co-located with:</strong> <br> <a href="https://2026.eurosys.org/">EuroSys 2026</a>
+            <strong>Co-located with:</strong> <br> <a href="https://2027.eurosys.org/">EuroSys 2027</a>
         </div>
         <div class="col-12 col-md-3">
-            <strong>Date:</strong> <br> 27th April 2026
+            <strong>Date:</strong> <br> April 19-22, 2027
         </div>
         <div class="col-12 col-md-3">
-            <strong>Location:</strong> <br> Edinburgh, Scotland
+            <strong>Location:</strong> <br> Rabat, Morocco
         </div>
         <div class="col-12 col-md-3">
-            <strong>Submission:</strong> <br> 24th of February 2026 
+            <strong>Submission:</strong> <br> 14th February 2027
         </div>
     </div>
 </div>
@@ -128,7 +128,7 @@ carousels:
 <div class="row home-overview">
   <div class="col-12 home-main-column">
     <p>
-      The GreenSys workshop, colocated with EuroSys 2026, aims to foster dialogue between systems and Artificial Intelligence (AI) researchers to identify solutions to key sustainability challenges in AI, ensuring a more sustainable future for AI development and deployment.
+      The GreenSys workshop, colocated with <a href="https://2027.eurosys.org/">EuroSys 2027</a>, aims to foster dialogue between systems and Artificial Intelligence (AI) researchers to identify solutions to key sustainability challenges in AI, ensuring a more sustainable future for AI development and deployment.
     </p>
 
     <p>
@@ -139,7 +139,7 @@ carousels:
       The sustainability of large-scale AI systems is particularly challenging due to the diversity in hardware architectures, software stacks, and model complexities. This variability necessitates innovative approaches to enhance energy and carbon efficiency throughout the AI model lifecycle. Addressing these challenges requires advancements in AI algorithms, hardware, and runtime systems that oversee complex cyber-physical infrastructures. Solutions must be data-driven and incorporate cross-layer optimization across models, hardware, software stacks, and energy sources.
     </p>
 
-    <p><strong>GreenSys 2026 will feature:</strong></p>
+    <p><strong>GreenSys 2027 will feature:</strong></p>
 
     <ol>
       <li><strong>Invited Talks:</strong> Presentations from leading industry practitioners and academic researchers.</li>
@@ -148,7 +148,7 @@ carousels:
     </ol>
 
     <p>
-      Join us at GreenSys in Edinburgh to contribute to the conversation and drive innovation towards a greener AI future.
+      Join us at GreenSys in Rabat to contribute to the conversation and drive innovation towards a greener AI future.
     </p>
   </div>
 
@@ -158,20 +158,12 @@ carousels:
       <p class="text-muted">Recent workshop updates</p>
       <div class="home-news-scroll">
         <div class="home-news-item">
-          <span class="home-news-date">April 2, 2026</span>
-          <p>The <a href="{{ '/program/' | relative_url }}">workshop program</a> is now available.</p>
+          <span class="home-news-date">December 3, 2026</span>
+          <p>The GreenSys 2027 website is live. GreenSys returns for its 3rd edition, co-located with <a href="https://2027.eurosys.org/">EuroSys 2027</a> in Rabat, Morocco. The paper submission deadline is 14th February 2027; see the <a href="{{ '/call-for-papers/' | relative_url }}">Call for Papers</a>.</p>
         </div>
         <div class="home-news-item">
-          <span class="home-news-date">April 1, 2026</span>
-          <p><a href="{{ '/speakers/' | relative_url }}">Speaker details</a> have been added to the website.</p>
-        </div>
-        <div class="home-news-item">
-          <span class="home-news-date">March 16, 2026</span>
-          <p>Paper notifications have been released.</p>
-        </div>
-        <div class="home-news-item">
-          <span class="home-news-date">February 24, 2026</span>
-          <p>The paper submission deadline has passed. Submission details remain available on the <a href="{{ '/call-for-papers/' | relative_url }}">Call for Papers</a> page.</p>
+          <span class="home-news-date">April 27, 2026</span>
+          <p>GreenSys 2026 took place in Edinburgh. The program and talks are available in the <a href="{{ '/2026/' | relative_url }}">2026 archive</a>.</p>
         </div>
       </div>
     </aside>

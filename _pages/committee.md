@@ -31,7 +31,7 @@ sections:
         more_info: >
           <p>University of California, Riverside, USA</p><br>
 
-  - title: Technical Program Committee (TPC)
+  - title: Technical Program Committee (TPC) (to be updated)
     template: list
     show_name: true
     items:
