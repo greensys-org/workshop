@@ -66,10 +66,7 @@ layout: page
                           {% endif %}
                           {% if profile.email %}
                             <div class="email-row">
-                              <a class="email-link" href="mailto:{{ profile.email }}">{{ profile.email }}</a>
-                              <button class="email-copy" type="button" data-email="{{ profile.email }}" aria-label="Copy email">
-                                ⧉
-                              </button>
+                              <a class="email-link" href="mailto:{{ profile.email }}" title="Email {{ profile.name }}" aria-label="Email {{ profile.name }}"><i class="fa-solid fa-envelope"></i></a>
                             </div>
                           {% endif %}
                           {% if profile.more_info %}
@@ -142,10 +139,7 @@ layout: page
                     {% endif %}
                     {% if profile.email %}
                       <div class="email-row">
-                        <a class="email-link" href="mailto:{{ profile.email }}">{{ profile.email }}</a>
-                        <button class="email-copy" type="button" data-email="{{ profile.email }}" aria-label="Copy email">
-                          ⧉
-                        </button>
+                        <a class="email-link" href="mailto:{{ profile.email }}" title="Email {{ profile.name }}" aria-label="Email {{ profile.name }}"><i class="fa-solid fa-envelope"></i></a>
                       </div>
                     {% endif %}
                     {% if profile.more_info %}

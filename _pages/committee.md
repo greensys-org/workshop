@@ -22,6 +22,15 @@ sections:
           <p>University of Amsterdam, Netherlands</p><br>
 
       - align: left
+        image: denisa.jpg
+        name: Denisa Constantinescu
+        link: https://www.denisa-c.com/about-me-cv
+        email: denisaandreea.constantinescu@unibas.ch
+        image_circular: true # crops the image to make it circular
+        more_info: >
+          <p>University of Basel, Switzerland</p><br>
+
+      - align: left
         image: ShaoleiRen.jpg
         name: Shaolei Ren
         link: https://shaoleiren.github.io/
@@ -148,6 +157,10 @@ sections:
         # more_info: >
           # <p>UC Santa Cruz, USA</p><br>
 
+      - name: Srinivasan Subramaniyan
+        url: https://srinivasans74.github.io/index.html
+        affiliation: The Ohio State University, USA
+
       - name: Thaleia Dimitra Doudali
         url: https://thaleia-dimitradoudali.github.io/
         affiliation: IMDEA Software Institute, Spain
@@ -189,19 +202,6 @@ sections:
           # <p>Stanford/JHU, USA</p><br>
   - title: Row
     sections:
-      - title: Publicity Chair
-        template: grid
-        show_name: true
-        profiles:
-          - align: left
-            image: srini.jpeg
-            name: Srinivasan Subramaniyan
-            link: https://srinivasans74.github.io/index.html
-            email: subramaniyan.4@buckeyemail.osu.edu
-            # content: about_goncalo.md
-            image_circular: true
-            more_info: >
-                <p>The Ohio State University, USA</p><br>
       - title: Web Chair
         template: grid
         show_name: true
