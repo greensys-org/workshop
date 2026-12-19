@@ -132,11 +132,11 @@ carousels:
     </p>
 
     <p>
-      The rapid expansion of Machine Learning (ML) and AI applications has brought significant sustainability challenges. These advanced computational models, with their intensive processing and data requirements, have substantially increased the energy consumption and carbon footprint of backend IT infrastructures.
+      The rapid expansion of Machine Learning (ML) and AI applications has brought significant sustainability challenges. AI data centers now draw power at the scale of small cities, increasing the energy, water, and carbon footprint of computing and placing new demands on electricity grids.
     </p>
 
     <p>
-      The sustainability of large-scale AI systems is particularly challenging due to the diversity in hardware architectures, software stacks, and model complexities. This variability necessitates innovative approaches to enhance energy and carbon efficiency throughout the AI model lifecycle. Addressing these challenges requires advancements in AI algorithms, hardware, and runtime systems that oversee complex cyber-physical infrastructures. Solutions must be data-driven and incorporate cross-layer optimization across models, hardware, software stacks, and energy sources.
+      Making AI sustainable requires efficiency at every layer, from hardware–software co-design and energy-aware software engineering to power- and carbon-aware workload management, dynamic inference orchestration, and energy-efficient AIOps, across the cloud and the edge. It also requires rethinking how AI data centers interact with the energy system: grid-interactive facilities, flexible AI workloads that participate in demand response, and tighter integration of renewable generation and energy storage. Solutions must be data-driven and incorporate cross-layer optimization across models, hardware, software stacks, and energy sources throughout the AI lifecycle.
     </p>
 
     <p><strong>GreenSys 2027 will feature:</strong></p>
