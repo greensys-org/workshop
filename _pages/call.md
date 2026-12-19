@@ -14,16 +14,19 @@ We invite contributions to the workshop proceedings. The workshop aims to provid
 
 We invite authors to submit research contributions across all areas of sustainable AI. Topics of interest include energy-aware training and inference methods, carbon-conscious large-scale AI systems, and studies analyzing the environmental impacts of AI—such as water usage, energy consumption, and carbon footprints. We also welcome work on platforms and architectures designed for sustainable computing. Specific topics include, but are not limited to
 
-- Sustainable AI Systems
-- AI Data Center Optimizations 
-- Analysis of Environmental impact of AI (Energy, Water, and Carbon Footprints, etc..)
-- Energy-Efficient AIOps
-- Power-Aware Workload Management
+- Sustainable AI Systems and Architectures
+- AI Data Center Optimization
+- Grid-Interactive AI Data Centers
+- Demand Response and Flexible AI Workloads
+- Renewable and Storage Integration for AI
+- Power- and Carbon-Aware Workload Management
 - Dynamic Inference Orchestration
-- Hardware-Software Co-design Methods
-- AI on Resource-Constrained Edge Devices
-- Software Engineering Practices for Energy-Aware AI
+- Energy-Efficient AIOps
+- Hardware–Software Co-Design
+- Sustainable AI at the Edge
+- Energy-Aware Software Engineering for AI
 - Carbon-Aware AI Lifecycle Management
+- Energy, Water, and Carbon Footprint of AI
 
 
 

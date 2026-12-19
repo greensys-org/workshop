@@ -64,6 +64,10 @@ sections:
         # more_info: >
           # <p>UC Santa Cruz, USA</p><br>
 
+      - name: Aditya Manglik
+        url: https://adityamanglik.github.io/
+        affiliation: Qualcomm
+
       # Nicolas Christianson: Stanford/JHU, USA
       - name: Dolly Sapra
         url: https://www.uva.nl/en/profile/s/a/d.sapra2/d.sapra.html
@@ -202,7 +206,7 @@ sections:
           # <p>Stanford/JHU, USA</p><br>
   - title: Row
     sections:
-      - title: Web Chair
+      - title: Web and Publicity Chair
         template: grid
         show_name: true
         profiles:
