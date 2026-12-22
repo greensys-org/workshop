@@ -40,6 +40,17 @@ sections:
         more_info: >
           <p>University of California, Riverside, USA</p><br>
 
+  - title: Steering Committee
+    template: list
+    show_name: true
+    items:
+      - name: Florina Ciorba
+        affiliation: University of Basel, Switzerland
+
+      - name: Ivona Brandić
+        url: https://www.ec.tuwien.ac.at/~ivona/
+        affiliation: TU Wien, Austria
+
   - title: Technical Program Committee (TPC) (to be updated)
     template: list
     show_name: true
