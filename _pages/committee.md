@@ -66,7 +66,7 @@ sections:
 
       - name: Aditya Manglik
         url: https://adityamanglik.github.io/
-        affiliation: Qualcomm
+        affiliation: ETH Zurich, Switzerland
 
       # Nicolas Christianson: Stanford/JHU, USA
       - name: Dolly Sapra
