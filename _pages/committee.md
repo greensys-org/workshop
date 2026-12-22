@@ -45,10 +45,11 @@ sections:
     show_name: true
     items:
       - name: Florina Ciorba
+        url: https://hpc.dmi.unibas.ch/people/florina-ciorba/
         affiliation: University of Basel, Switzerland
 
       - name: Ivona Brandić
-        url: https://www.ec.tuwien.ac.at/~ivona/
+        url: https://informatics.tuwien.ac.at/people/ivona-brandic/
         affiliation: TU Wien, Austria
 
   - title: Technical Program Committee (TPC) (to be updated)
